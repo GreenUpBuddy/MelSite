@@ -14,7 +14,7 @@ import MenuIcon from "@mui/icons-material/Menu";
 import HomeIcon from "@mui/icons-material/Home";
 import EventIcon from "@mui/icons-material/Event";
 import FavoriteIcon from "@mui/icons-material/Favorite";
-import { Link } from "next/link";
+import Link from "next/link";
 import { useState } from "react";
 
 export const MuiDrawer = () => {
@@ -58,7 +58,7 @@ export const MuiDrawer = () => {
               <ListItemButton
                 key={text}
                 component={Link}
-                to={
+                href={
                   text == "Home"
                     ? "/"
                     : text == "Book"

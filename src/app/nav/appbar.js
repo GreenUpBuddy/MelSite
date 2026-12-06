@@ -6,7 +6,7 @@ import { MuiDrawer } from './drawer';
 import { Toolbar } from '@mui/material';
 
 export const MyAppBar = () => {
-  const img = require("/public/images/image_50339841_cleaned_resized.png");
+  const img = require("/public/images/image_50339841_cleaned_resized.png").default;
 
   return (
     <Box sx={{ paddingBottom: { xs: 7, md: 15 } }}>
